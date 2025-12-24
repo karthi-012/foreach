@@ -1,0 +1,6 @@
+arr.foreach(
+(ele,index)=>{
+if(ele.toLowerCase()=='hemanth')
+console.log(ele)
+}
+)
